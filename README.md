@@ -1,6 +1,9 @@
+
+> [OoOO - Out Of Open Source 😜] - Currently, I am less active as a contributor and maintainer because I need to boost time with my family. Will get back to regular activities once catch up the chaos in my life.
+
 ## About Me:
 Hi there 👋
-<br />🙋‍♂️Just a standard human being and a typical dev that likes to code.
+<br />🙋‍♂️Just a standard human being and a typical dev who likes to code.
 <br />🤩 I am a Microsoft MVP in M365 Development
 <br />⭐ I am one of the community initiative coordinators of the [Microsoft 365 & Power Platform Community (PnP Team)](https://pnp.github.io/#team) #CommunityRocks
 <br />🛠️ I am a maintainer of [CLI for Microsoft 365](https://github.com/pnp/cli-microsoft365). Let me know if you need any guidance or help related to Microsoft 365 (not only CLI 😉).
